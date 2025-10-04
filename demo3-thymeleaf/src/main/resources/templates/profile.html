@@ -1,0 +1,9 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org" xmlns:sec="http://www.thymeleaf.org/extras/spring-security">
+<head><meta charset="UTF-8"><title>Profile</title></head>
+<body>
+<h2>Welcome, <span th:text="${username}">user</span></h2>
+<p>Your roles: <span th:text="${roles}"></span></p>
+<p><a th:href="@{/logout}">Logout</a></p>
+</body>
+</html>

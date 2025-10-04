@@ -1,0 +1,11 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org"
+      xmlns:sec="http://www.thymeleaf.org/extras/spring-security">
+<head><meta charset="UTF-8"><title>Demo3 Index</title></head>
+<body>
+<h1>Demo3 - Thymeleaf</h1>
+<p><a th:href="@{/login}">Login</a> | <a th:href="@{/profile}">Profile (protected)</a></p>
+<div sec:authorize="isAuthenticated()">You are logged in.</div>
+<div sec:authorize="isAnonymous()">You are not logged in.</div>
+</body>
+</html>
